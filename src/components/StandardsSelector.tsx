@@ -10,6 +10,7 @@ import {
 } from "@/lib/standards-data";
 import { XQButton } from "@/design-system/components/Button";
 import { XQBadge } from "@/design-system/components/Badge";
+import ChevronIcon from "@/components/ChevronIcon";
 
 interface Props {
   standards: Standard[];
@@ -31,6 +32,7 @@ export default function StandardsSelector({
   const searchRef = useRef<HTMLInputElement>(null);
 
   const groups = selectedFramework ? FRAMEWORKS[selectedFramework] : [];
+  const isAdded = (code: string) => standards.some((s) => s.code === code);
 
   useEffect(() => {
     function handleClickOutside(e: MouseEvent) {
@@ -86,7 +88,7 @@ export default function StandardsSelector({
       return;
     }
 
-    if (standards.some((s) => s.code === match.code)) {
+    if (isAdded(match.code)) {
       setError("Standard already added");
       return;
     }
@@ -129,7 +131,7 @@ export default function StandardsSelector({
           {COURSE_PRESETS.map((preset) => {
             const resolved = resolvePreset(preset);
             const newCount = resolved.filter(
-              (s) => !standards.some((added) => added.code === s.code)
+              (s) => !isAdded(s.code)
             ).length;
             const allAdded = newCount === 0;
 
@@ -141,7 +143,7 @@ export default function StandardsSelector({
                 onClick={() => {
                   const newStandards = resolved
                     .filter(
-                      (s) => !standards.some((added) => added.code === s.code)
+                      (s) => !isAdded(s.code)
                     )
                     .map((s) => ({
                       code: s.code,
@@ -231,19 +233,9 @@ export default function StandardsSelector({
                   ? "Select a standard..."
                   : "Choose a framework first"}
             </span>
-            <svg
-              className={`w-4 h-4 xq-text-tertiary shrink-0 xq-transition-fast transition-transform ${dropdownOpen ? "rotate-180" : ""}`}
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M19 9l-7 7-7-7"
-              />
-            </svg>
+            <span className="xq-text-tertiary">
+              <ChevronIcon open={dropdownOpen} />
+            </span>
           </button>
 
           {dropdownOpen && (
@@ -270,9 +262,7 @@ export default function StandardsSelector({
                         {group.label}
                       </div>
                       {group.standards.map((s) => {
-                        const alreadyAdded = standards.some(
-                          (added) => added.code === s.code
-                        );
+                        const alreadyAdded = isAdded(s.code);
                         return (
                           <button
                             key={s.code}

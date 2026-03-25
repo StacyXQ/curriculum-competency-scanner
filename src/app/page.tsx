@@ -71,57 +71,58 @@ export default function Home() {
 
   return (
     <div className="flex flex-col flex-1 items-center">
-      <header className="w-full xq-bg-primary-inverse py-8">
-        <div className="max-w-3xl mx-auto px-6">
-          <h1 className="xq-headline-40 xq-text-brand">
+      {/* Header */}
+      <header className="w-full xq-bg-primary-inverse py-10 pb-12">
+        <div className="max-w-4xl mx-auto px-6">
+          <h1 className="xq-display-56 xq-text-primary-inverse">
             Competency Scanner
           </h1>
-          <p className="xq-body-18 xq-text-secondary-inverse mt-2">
-            Identify the highest-leverage competency for your course
+          <p className="xq-body-20 xq-text-secondary-inverse mt-3 max-w-xl">
+            Identify the highest-leverage competency for your course by
+            analyzing your standards and units.
           </p>
+
+          {/* Step indicator — inside header */}
+          <div className="flex items-center gap-2 mt-8">
+            {STEPS.map((s, i) => (
+              <div key={s.key} className="flex items-center gap-2">
+                <div
+                  className={`flex items-center justify-center w-7 h-7 rounded-full xq-body-12-bold xq-transition-fast transition-colors ${
+                    i <= currentStepIndex
+                      ? "xq-bg-brand text-[var(--xq-content-fixed-primary)]"
+                      : "bg-white/10 xq-text-secondary-inverse"
+                  }`}
+                >
+                  {i + 1}
+                </div>
+                <span
+                  className={`xq-body-14 xq-transition-fast transition-colors ${
+                    i <= currentStepIndex
+                      ? "xq-text-primary-inverse"
+                      : "xq-text-secondary-inverse opacity-50"
+                  }`}
+                >
+                  {s.label}
+                </span>
+                {i < STEPS.length - 1 && (
+                  <div
+                    className={`w-8 h-px xq-transition-fast transition-colors ${
+                      i < currentStepIndex
+                        ? "bg-[var(--xq-color-brand)]"
+                        : "bg-white/15"
+                    }`}
+                  />
+                )}
+              </div>
+            ))}
+          </div>
         </div>
       </header>
 
-      {/* Step indicator */}
-      <div className="w-full max-w-3xl mx-auto px-6 pt-8">
-        <div className="flex items-center gap-3">
-          {STEPS.map((s, i) => (
-            <div key={s.key} className="flex items-center gap-3">
-              <div
-                className={`flex items-center justify-center w-8 h-8 rounded-full xq-body-14-bold transition-colors ${
-                  i <= currentStepIndex
-                    ? "xq-bg-brand xq-text-primary"
-                    : "xq-bg-tertiary xq-text-tertiary"
-                }`}
-              >
-                {i + 1}
-              </div>
-              <span
-                className={`xq-body-14-bold ${
-                  i <= currentStepIndex
-                    ? "xq-text-primary"
-                    : "xq-text-tertiary"
-                }`}
-              >
-                {s.label}
-              </span>
-              {i < STEPS.length - 1 && (
-                <div
-                  className={`w-12 h-0.5 transition-colors ${
-                    i < currentStepIndex
-                      ? "bg-[var(--xq-color-brand)]"
-                      : "xq-bg-tertiary"
-                  }`}
-                />
-              )}
-            </div>
-          ))}
-        </div>
-      </div>
-
-      <main className="w-full max-w-3xl mx-auto px-6 py-8">
+      {/* Content */}
+      <main className="w-full max-w-4xl mx-auto px-6 py-10 -mt-4">
         {error && (
-          <div className="mb-6 p-4 xq-bg-error border xq-border-error xq-rounded-card">
+          <div className="mb-8 p-4 border border-[var(--xq-color-error)] xq-rounded-card bg-[var(--xq-color-error-10)]">
             <p className="xq-body-14 text-[var(--xq-color-error)]">
               {error}
             </p>
@@ -151,6 +152,18 @@ export default function Home() {
           <ResultsDisplay result={result} onStartOver={handleStartOver} />
         )}
       </main>
+
+      {/* Footer */}
+      <footer className="w-full mt-auto py-6 border-t xq-border-primary">
+        <div className="max-w-4xl mx-auto px-6 flex items-center justify-between">
+          <span className="xq-body-12 xq-text-tertiary">
+            Powered by XQ Reframe
+          </span>
+          <span className="xq-body-12 xq-text-tertiary">
+            XQ Institute
+          </span>
+        </div>
+      </footer>
     </div>
   );
 }

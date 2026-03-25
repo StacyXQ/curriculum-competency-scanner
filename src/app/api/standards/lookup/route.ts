@@ -1,7 +1,8 @@
-import { NextRequest, NextResponse } from "next/server";
+import { NextRequest } from "next/server";
 import { generateText, stepCountIs } from "ai";
 import { anthropic } from "@ai-sdk/anthropic";
 import { createMCPClient } from "@ai-sdk/mcp";
+import { extractJsonFromText, jsonError } from "@/lib/utils";
 
 export async function POST(req: NextRequest) {
   const mcpClient = await createMCPClient({
@@ -15,10 +16,7 @@ export async function POST(req: NextRequest) {
     const { statementCode, jurisdiction } = await req.json();
 
     if (!statementCode) {
-      return NextResponse.json(
-        { error: "statementCode is required" },
-        { status: 400 }
-      );
+      return jsonError("statementCode is required", 400);
     }
 
     const tools = await mcpClient.tools();
@@ -38,21 +36,15 @@ Use the find_standard_statement tool to retrieve it. Then return ONLY a JSON obj
 - "uuid": the caseIdentifierUUID (if available)`,
     });
 
-    const jsonMatch = text.match(/\{[\s\S]*\}/);
-    if (jsonMatch) {
-      return NextResponse.json(JSON.parse(jsonMatch[0]));
+    const parsed = extractJsonFromText(text);
+    if (parsed) {
+      return Response.json(parsed);
     }
 
-    return NextResponse.json(
-      { error: "Could not parse standard from response" },
-      { status: 500 }
-    );
+    return jsonError("Could not parse standard from response");
   } catch (error) {
     console.error("Standards lookup error:", error);
-    return NextResponse.json(
-      { error: "Failed to look up standard" },
-      { status: 500 }
-    );
+    return jsonError("Failed to look up standard");
   } finally {
     await mcpClient.close();
   }
