@@ -1,0 +1,132 @@
+/**
+ * XQ Design System - Component Styles & Dark Mode
+ */
+
+/* ==========================================================================
+   DARK MODE SUPPORT
+   Automatically swaps semantic tokens to their inverse values.
+   Supports both system preference and manual toggle via data-theme attribute.
+   ========================================================================== */
+
+/* Dark mode tokens - applied via system preference OR manual toggle */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]),
+  [data-theme="dark"] {
+    /* Background tokens */
+    --xq-bg-primary: var(--xq-color-gray-90);
+    --xq-bg-secondary: var(--xq-color-black-a40);
+    --xq-bg-tertiary: var(--xq-color-gray-70);
+    --xq-bg-quaternary: var(--xq-color-gray-60);
+
+    /* Content tokens */
+    --xq-content-primary: var(--xq-color-white-a100);
+    --xq-content-secondary: var(--xq-color-white-a70);
+    --xq-content-tertiary: var(--xq-color-gray-40);
+    --xq-content-disabled: var(--xq-color-white-a30);
+
+    /* Line tokens */
+    --xq-line-alpha: var(--xq-color-white-a20);
+    --xq-line-primary: var(--xq-color-gray-70);
+    --xq-line-emphasis: var(--xq-color-gray-80);
+    --xq-line-input: var(--xq-color-gray-60);
+    --xq-line-disabled: var(--xq-color-white-a30);
+
+    /* State tokens */
+    --xq-state-disabled: var(--xq-color-white-a8);
+    --xq-state-hover: var(--xq-color-white-a10);
+    --xq-state-press: var(--xq-color-white-a12);
+    --xq-state-active: var(--xq-color-white-a12);
+
+    /* Shadow tokens */
+    --xq-shadow-light: rgba(0, 0, 0, 0.3);
+    --xq-shadow-heavy: rgba(0, 0, 0, 0.6);
+  }
+}
+
+/* Dark mode - manual toggle (when system prefers light) */
+@media (prefers-color-scheme: light) {
+  [data-theme="dark"] {
+    /* Background tokens */
+    --xq-bg-primary: var(--xq-color-gray-90);
+    --xq-bg-secondary: var(--xq-color-black-a40);
+    --xq-bg-tertiary: var(--xq-color-gray-70);
+    --xq-bg-quaternary: var(--xq-color-gray-60);
+
+    /* Content tokens */
+    --xq-content-primary: var(--xq-color-white-a100);
+    --xq-content-secondary: var(--xq-color-white-a70);
+    --xq-content-tertiary: var(--xq-color-gray-40);
+    --xq-content-disabled: var(--xq-color-white-a30);
+
+    /* Line tokens */
+    --xq-line-alpha: var(--xq-color-white-a20);
+    --xq-line-primary: var(--xq-color-gray-70);
+    --xq-line-emphasis: var(--xq-color-gray-80);
+    --xq-line-input: var(--xq-color-gray-60);
+    --xq-line-disabled: var(--xq-color-white-a30);
+
+    /* State tokens */
+    --xq-state-disabled: var(--xq-color-white-a8);
+    --xq-state-hover: var(--xq-color-white-a10);
+    --xq-state-press: var(--xq-color-white-a12);
+    --xq-state-active: var(--xq-color-white-a12);
+
+    /* Shadow tokens */
+    --xq-shadow-light: rgba(0, 0, 0, 0.3);
+    --xq-shadow-heavy: rgba(0, 0, 0, 0.6);
+  }
+}
+
+/* Light mode override - allows any element to force light tokens via data-theme="light" */
+[data-theme="light"] {
+  /* Background tokens */
+  --xq-bg-primary: var(--xq-color-white-a100);
+  --xq-bg-secondary: var(--xq-color-gray-8);
+  --xq-bg-tertiary: var(--xq-color-gray-8);
+  --xq-bg-quaternary: var(--xq-color-gray-30);
+
+  /* Content tokens */
+  --xq-content-primary: var(--xq-color-gray-90);
+  --xq-content-secondary: var(--xq-color-black-a70);
+  --xq-content-tertiary: var(--xq-color-gray-50);
+  --xq-content-disabled: var(--xq-color-gray-50);
+
+  /* Line tokens */
+  --xq-line-alpha: var(--xq-color-black-a12);
+  --xq-line-primary: var(--xq-color-gray-70);
+  --xq-line-emphasis: var(--xq-color-gray-80);
+  --xq-line-input: var(--xq-color-warm-gray-input);
+  --xq-line-disabled: var(--xq-color-gray-50);
+
+  /* State tokens */
+  --xq-state-disabled: var(--xq-color-black-a3);
+  --xq-state-hover: var(--xq-color-black-a8);
+  --xq-state-press: var(--xq-color-black-a12);
+  --xq-state-active: var(--xq-color-black-a100);
+
+  /* Shadow tokens */
+  --xq-shadow-light: var(--xq-color-black-a8);
+  --xq-shadow-heavy: var(--xq-color-black-a40);
+}
+
+/* ==========================================================================
+   LOADING DOTS ANIMATION
+   Staggered bounce animation for XQLoadingDots component
+   ========================================================================== */
+
+@keyframes xq-loading-dot {
+  0%,
+  80%,
+  100% {
+    opacity: 0.3;
+    transform: scale(0.8);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-xq-loading-dot {
+  animation: xq-loading-dot 1s ease-in-out infinite;
+}

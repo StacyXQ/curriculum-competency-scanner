@@ -1,0 +1,15 @@
+/**
+ * XQ Design System - Entry Point
+ *
+ * Import this single file to get all design system styles:
+ *   @import "@xq/design-system/styles/xq-design-system.css";
+ *
+ * Or import individual modules:
+ *   @import "@xq/design-system/styles/tokens.css";
+ *   @import "@xq/design-system/styles/utilities.css";
+ *   @import "@xq/design-system/styles/components.css";
+ */
+
+@import "./tokens.css";
+@import "./utilities.css";
+@import "./components.css";

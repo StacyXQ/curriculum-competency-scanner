@@ -1,0 +1,456 @@
+/**
+ * XQ Design System - Design Tokens
+ *
+ * This CSS file contains:
+ * - Font-face declarations for American Grotesk Condensed and KMR Waldenburg
+ * - CSS custom properties (design tokens)
+ * - Transition tokens
+ *
+ * Updated November 2025
+ */
+
+/* ==========================================================================
+   FONT FACE DECLARATIONS
+   ========================================================================== */
+
+/* American Grotesk Condensed - Display/Headlines */
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-thin.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-thin-italic.woff2") format("woff2");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-light-italic.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-medium-italic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-bold-italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-heavy.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-heavy-italic.woff2") format("woff2");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "American Grotesk Condensed";
+  src: url("/fonts/american-grotesk-condensed-black-italic.woff2") format("woff2");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* KMR Waldenburg - Body Text */
+@font-face {
+  font-family: "KMR Waldenburg";
+  src: url("/fonts/kmrwaldenburg-light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "KMR Waldenburg";
+  src: url("/fonts/kmrwaldenburg-lightitalic.woff2") format("woff2");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "KMR Waldenburg";
+  src: url("/fonts/kmrwaldenburg-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "KMR Waldenburg";
+  src: url("/fonts/kmrwaldenburg-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "KMR Waldenburg";
+  src: url("/fonts/kmrwaldenburg-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "KMR Waldenburg";
+  src: url("/fonts/kmrwaldenburg-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "KMR Waldenburg";
+  src: url("/fonts/kmrwaldenburg-bolditalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ==========================================================================
+   CSS CUSTOM PROPERTIES (DESIGN TOKENS)
+   ========================================================================== */
+
+:root {
+  /* -------------------------------------------------------------------------
+     FONT FAMILIES
+     ------------------------------------------------------------------------- */
+  --xq-font-display: "American Grotesk Condensed", sans-serif;
+  --xq-font-body: "KMR Waldenburg", serif;
+
+  /* -------------------------------------------------------------------------
+     BRAND COLORS - Greens
+     ------------------------------------------------------------------------- */
+  --xq-color-brand: #21cd4f;
+  --xq-color-lime: #a8c43c;
+  --xq-color-green: #5a9e4b;
+  --xq-color-moss: #8aa87a;
+  --xq-color-teal: #7a9e9a;
+
+  /* -------------------------------------------------------------------------
+     BRAND COLORS - Blues & Purples
+     ------------------------------------------------------------------------- */
+  --xq-color-cerulean: #6fa8dc;
+  --xq-color-blue: #5b7fb8;
+  --xq-color-navy: #2a3875;
+  --xq-color-purple: #8a6aad;
+  --xq-color-lavender: #c5a8e0;
+
+  /* -------------------------------------------------------------------------
+     BRAND COLORS - Pinks & Oranges
+     ------------------------------------------------------------------------- */
+  --xq-color-pink: #d8a8d8;
+  --xq-color-watermelon: #e07068;
+  --xq-color-flame: #d05548;
+  --xq-color-orange: #e09550;
+  --xq-color-mustard: #c8b848;
+
+  /* -------------------------------------------------------------------------
+     FEEDBACK COLORS - Red
+     ------------------------------------------------------------------------- */
+  --xq-color-red-1: #e8d0ce;
+  --xq-color-red-2: #d88080;
+  --xq-color-red-3: #c05050;
+
+  /* -------------------------------------------------------------------------
+     FEEDBACK COLORS - Yellow
+     ------------------------------------------------------------------------- */
+  --xq-color-yellow-1: #e5e0c8;
+  --xq-color-yellow-2: #d0c870;
+  --xq-color-yellow-3: #a8a048;
+
+  /* -------------------------------------------------------------------------
+     FEEDBACK COLORS - Green (Success)
+     ------------------------------------------------------------------------- */
+  --xq-color-green-1: #d0dcc8;
+  --xq-color-green-2: #70a058;
+  --xq-color-green-3: #607840;
+
+  /* -------------------------------------------------------------------------
+     NEUTRAL COLORS
+     ------------------------------------------------------------------------- */
+  /* White Alpha Scale */
+  --xq-color-white-a0: transparent;
+  --xq-color-white-a8: rgba(255, 255, 255, 0.08);
+  --xq-color-white-a10: rgba(255, 255, 255, 0.1);
+  --xq-color-white-a12: rgba(255, 255, 255, 0.12);
+  --xq-color-white-a20: rgba(255, 255, 255, 0.2);
+  --xq-color-white-a30: rgba(255, 255, 255, 0.3);
+  --xq-color-white-a70: rgba(255, 255, 255, 0.7);
+  --xq-color-white-a90: rgba(255, 255, 255, 0.9);
+  --xq-color-white-a100: #ffffff;
+
+  /* Black Alpha Scale */
+  --xq-color-black-a0: transparent;
+  --xq-color-black-a3: rgba(0, 0, 0, 0.03);
+  --xq-color-black-a6: rgba(0, 0, 0, 0.06);
+  --xq-color-black-a8: rgba(0, 0, 0, 0.08);
+  --xq-color-black-a12: rgba(0, 0, 0, 0.12);
+  --xq-color-black-a20: rgba(0, 0, 0, 0.2);
+  --xq-color-black-a40: rgba(0, 0, 0, 0.4);
+  --xq-color-black-a50: rgba(0, 0, 0, 0.5);
+  --xq-color-black-a60: rgba(0, 0, 0, 0.6);
+  --xq-color-black-a70: rgba(0, 0, 0, 0.7);
+  --xq-color-black-a100: #000000;
+
+  /* Gray Solid Scale */
+  --xq-color-gray-5: #f2f2f2;
+  --xq-color-gray-8: #e7e7e4;
+  --xq-color-gray-10: #e6e6e6;
+  --xq-color-gray-20: #cccccc;
+  --xq-color-gray-30: #b3b3b3;
+  --xq-color-gray-40: #999999;
+  --xq-color-gray-50: #808080;
+  --xq-color-gray-60: #666666;
+  --xq-color-gray-70: #4d4d4d;
+  --xq-color-gray-80: #333333;
+  --xq-color-gray-90: #1a1a1a;
+  --xq-color-gray-95: #0d0d0d;
+
+  /* Beige */
+  --xq-color-beige-5: #faf8f5;
+
+  /* Warm Gray (for form inputs) */
+  --xq-color-warm-gray-input: #c2c1b3;
+  --xq-color-warm-gray-input-inverse: #808073;
+
+  /* Updated Error Red */
+  --xq-color-error-red: #ef0a25;
+  --xq-color-error-red-inverse: #ff4b55;
+
+  /* -------------------------------------------------------------------------
+     SEMANTIC TOKENS - BACKGROUND
+     ------------------------------------------------------------------------- */
+  --xq-bg-primary: var(--xq-color-white-a100);
+  --xq-bg-primary-inverse: var(--xq-color-gray-90);
+  --xq-bg-secondary: var(--xq-color-gray-8);
+  --xq-bg-secondary-inverse: var(--xq-color-black-a40);
+  --xq-bg-tertiary: var(--xq-color-gray-8);
+  --xq-bg-tertiary-inverse: var(--xq-color-gray-70);
+  --xq-bg-quaternary: var(--xq-color-gray-30);
+  --xq-bg-quaternary-inverse: var(--xq-color-gray-60);
+  --xq-bg-brand: var(--xq-color-brand);
+  --xq-bg-success: var(--xq-color-green-1);
+  --xq-bg-success-inverse: var(--xq-color-green-2);
+  --xq-bg-error: var(--xq-color-red-3);
+  --xq-bg-error-inverse: var(--xq-color-red-1);
+  --xq-bg-warning: var(--xq-color-yellow-2);
+  --xq-bg-warning-inverse: var(--xq-color-yellow-1);
+  --xq-bg-skrimm-image: var(--xq-color-black-a20);
+  --xq-bg-skrimm-overlay: var(--xq-color-black-a50);
+  --xq-bg-skrimm-overlay-2: var(--xq-color-black-a60);
+  --xq-bg-blur: var(--xq-color-white-a30);
+  --xq-bg-blur-inverse: var(--xq-color-black-a40);
+
+  /* -------------------------------------------------------------------------
+     SEMANTIC TOKENS - CONTENT (TEXT)
+     ------------------------------------------------------------------------- */
+  --xq-content-primary: var(--xq-color-gray-90);
+  --xq-content-primary-inverse: var(--xq-color-white-a100);
+  --xq-content-fixed-primary: var(--xq-color-gray-90);
+  --xq-content-fixed-primary-inverse: var(--xq-color-white-a100);
+  --xq-content-secondary: var(--xq-color-black-a70);
+  --xq-content-secondary-inverse: var(--xq-color-white-a70);
+  --xq-content-fixed-secondary: var(--xq-color-black-a70);
+  --xq-content-fixed-secondary-inverse: var(--xq-color-white-a70);
+  --xq-content-brand-primary: var(--xq-color-brand);
+  --xq-content-tertiary: var(--xq-color-gray-50);
+  --xq-content-tertiary-inverse: var(--xq-color-gray-40);
+  --xq-content-notification: var(--xq-color-blue);
+  --xq-content-error: var(--xq-color-error-red);
+  --xq-content-error-inverse: var(--xq-color-error-red-inverse);
+  --xq-content-success: var(--xq-color-green-3);
+  --xq-content-success-inverse: var(--xq-color-green-2);
+  --xq-content-disabled: var(--xq-color-gray-50);
+  --xq-content-disabled-inverse: var(--xq-color-white-a30);
+
+  /* -------------------------------------------------------------------------
+     SEMANTIC TOKENS - LINE (BORDERS)
+     ------------------------------------------------------------------------- */
+  --xq-line-alpha: var(--xq-color-black-a12);
+  --xq-line-alpha-inverse: var(--xq-color-white-a20);
+  --xq-line-primary: var(--xq-color-gray-30);
+  --xq-line-primary-inverse: var(--xq-color-gray-70);
+  --xq-line-brand: var(--xq-color-brand);
+  --xq-line-brand-inverse: var(--xq-color-brand);
+  --xq-line-emphasis: var(--xq-color-gray-90);
+  --xq-line-emphasis-inverse: var(--xq-color-white-a100);
+  --xq-line-input: var(--xq-color-warm-gray-input);
+  --xq-line-input-inverse: var(--xq-color-warm-gray-input-inverse);
+  --xq-line-error: var(--xq-color-error-red);
+  --xq-line-error-inverse: var(--xq-color-error-red-inverse);
+  --xq-line-disabled: var(--xq-color-gray-50);
+  --xq-line-disabled-inverse: var(--xq-color-white-a30);
+
+  /* -------------------------------------------------------------------------
+     SEMANTIC TOKENS - STATES (INTERACTIVE)
+     ------------------------------------------------------------------------- */
+  --xq-state-disabled: var(--xq-color-black-a3);
+  --xq-state-disabled-inverse: var(--xq-color-white-a8);
+  --xq-state-hover: var(--xq-color-black-a8);
+  --xq-state-hover-inverse: var(--xq-color-white-a10);
+  --xq-state-press: var(--xq-color-black-a12);
+  --xq-state-press-inverse: var(--xq-color-white-a12);
+  --xq-state-active: var(--xq-color-black-a100);
+  --xq-state-active-inverse: var(--xq-color-white-a12);
+  --xq-state-active-brand: var(--xq-color-brand);
+  --xq-state-active-brand-inverse: var(--xq-color-brand);
+
+  /* -------------------------------------------------------------------------
+     SEMANTIC TOKENS - SHADOWS
+     ------------------------------------------------------------------------- */
+  --xq-shadow-light: var(--xq-color-black-a8);
+  --xq-shadow-medium: var(--xq-color-black-a12);
+  --xq-shadow-heavy: var(--xq-color-black-a40);
+
+  /* -------------------------------------------------------------------------
+     COMPONENT TOKENS - DENSITY (HEIGHTS)
+     ------------------------------------------------------------------------- */
+  --xq-density-button-lg: 80px;
+  --xq-density-button-md: 60px;
+  --xq-density-button-sm: 40px;
+  --xq-density-input-lg: 80px;
+  --xq-density-input-md: 60px;
+  --xq-density-input-sm: 40px;
+  --xq-density-search-lg: 60px;
+  --xq-density-search-md: 40px;
+  --xq-density-search-sm: 32px;
+  --xq-density-mtabs-lg: 60px;
+  --xq-density-row-md: 48px;
+  --xq-density-segment-lg: 60px;
+  --xq-density-segment-md: 52px;
+  --xq-density-segment-sm: 40px;
+  --xq-density-sidenav-md: 48px;
+  --xq-density-switch-sm: 32px;
+  --xq-density-switch-width: 48px;
+  --xq-density-tab-pill-lg: 48px;
+  --xq-density-tab-pill-md: 40px;
+  --xq-density-tab-pill-sm: 32px;
+  --xq-density-tab-underline-md: 40px;
+  --xq-density-tab-underline-sm: 32px;
+
+  /* -------------------------------------------------------------------------
+     COMPONENT TOKENS - MARKETING (PADDING)
+     ------------------------------------------------------------------------- */
+  --xq-marketing-desktop-h: 140px;
+  --xq-marketing-desktop-v: 100px;
+  --xq-marketing-tablet-h: 40px;
+  --xq-marketing-tablet-v: 60px;
+  --xq-marketing-mobile-h: 20px;
+  --xq-marketing-mobile-v: 60px;
+
+  /* -------------------------------------------------------------------------
+     COMPONENT TOKENS - RADIUS (BORDER RADIUS)
+     ------------------------------------------------------------------------- */
+  --xq-radius-button: 100px;
+  --xq-radius-card: 0px;
+  --xq-radius-checkbox: 0px;
+  --xq-radius-badge: 0px;
+  --xq-radius-image: 0px;
+  --xq-radius-input: 0px;
+  --xq-radius-overlay: 12px;
+  --xq-radius-row: 0px;
+  --xq-radius-search: 100px;
+  --xq-radius-segment: 100px;
+  --xq-radius-sidenav: 100px;
+  --xq-radius-switch: 100px;
+
+  /* -------------------------------------------------------------------------
+     COMPONENT TOKENS - Z-INDEX
+     ------------------------------------------------------------------------- */
+  --xq-z-index-dropdown: 100;
+  --xq-z-index-sticky: 200;
+  --xq-z-index-modal: 300;
+  --xq-z-index-popover: 400;
+  --xq-z-index-tooltip: 500;
+
+  /* -------------------------------------------------------------------------
+     COMPONENT TOKENS - STROKE (BORDER WIDTH)
+     ------------------------------------------------------------------------- */
+  --xq-stroke-base: 1.5px;
+  --xq-stroke-light: 1px;
+  --xq-stroke-emphasis: 2px;
+
+  /* -------------------------------------------------------------------------
+     TRANSITION TOKENS
+     ------------------------------------------------------------------------- */
+  --xq-transition-fast: 150ms ease-out;
+  --xq-transition-base: 250ms ease-out;
+  --xq-transition-slow: 400ms ease-out;
+}

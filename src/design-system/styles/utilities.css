@@ -1,0 +1,983 @@
+/**
+ * XQ Design System - Utility Classes
+ */
+
+/* ==========================================================================
+   TYPOGRAPHY UTILITY CLASSES
+   ========================================================================== */
+
+/* -------------------------------------------------------------------------
+   DISPLAY TEXT - American Grotesk Condensed Bold
+   Large display text for hero sections and major headlines
+   ------------------------------------------------------------------------- */
+.xq-display-280 {
+  font-family: var(--xq-font-display);
+  font-weight: 700;
+  font-size: 200px;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.xq-display-160 {
+  font-family: var(--xq-font-display);
+  font-weight: 700;
+  font-size: 160px;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.xq-display-80 {
+  font-family: var(--xq-font-display);
+  font-weight: 700;
+  font-size: 80px;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.xq-display-56 {
+  font-family: var(--xq-font-display);
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+/* -------------------------------------------------------------------------
+   HEADLINE TEXT - American Grotesk Condensed Heavy
+   Section headlines and major headings
+   ------------------------------------------------------------------------- */
+.xq-headline-48 {
+  font-family: var(--xq-font-display);
+  font-weight: 800;
+  font-size: 48px;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.xq-headline-40 {
+  font-family: var(--xq-font-display);
+  font-weight: 800;
+  font-size: 40px;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.xq-headline-32 {
+  font-family: var(--xq-font-display);
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.xq-headline-28 {
+  font-family: var(--xq-font-display);
+  font-weight: 800;
+  font-size: 28px;
+  line-height: 1.0;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+/* -------------------------------------------------------------------------
+   BODY TEXT - KMR Waldenburg
+   Paragraph and general body copy
+   ------------------------------------------------------------------------- */
+.xq-body-32 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+}
+
+.xq-body-26 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+}
+
+.xq-body-26-bold {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 26px;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+}
+
+.xq-body-20 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-20-bold {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-20-link {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  text-decoration: underline;
+}
+
+.xq-body-18 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-18-bold {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-18-link {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  text-decoration: underline;
+}
+
+.xq-body-16 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-16-bold {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-16-link {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  text-decoration: underline;
+}
+
+.xq-body-14 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-14-bold {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-14-link {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  text-decoration: underline;
+}
+
+.xq-body-12 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-12-bold {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-12-link {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  text-decoration: underline;
+}
+
+.xq-body-12-strikethru {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  text-decoration: line-through;
+}
+
+.xq-body-10 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-10-bold {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-8 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 8px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-8-bold {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 8px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-6 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 6px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-body-6-bold {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 6px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+/* -------------------------------------------------------------------------
+   OVERLINE TEXT - KMR Waldenburg Regular
+   Small uppercase labels and category markers
+   ------------------------------------------------------------------------- */
+.xq-overline-14 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.0;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.xq-overline-12 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.0;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+
+/* -------------------------------------------------------------------------
+   ANNOTATION TEXT - KMR Waldenburg
+   Small text for captions and annotations
+   ------------------------------------------------------------------------- */
+.xq-annotation-16 {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.0;
+  letter-spacing: 0.01em;
+  text-transform: capitalize;
+}
+
+.xq-annotation-14 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.0;
+  letter-spacing: 0.01em;
+}
+
+.xq-annotation-12 {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.0;
+  letter-spacing: 0.01em;
+  text-transform: capitalize;
+}
+
+/* ==========================================================================
+   COMPONENT TEXT STYLES
+   ========================================================================== */
+
+.xq-badge-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.0;
+  letter-spacing: -0.01em;
+}
+
+.xq-count-badge-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.0;
+  letter-spacing: -0.01em;
+}
+
+.xq-button-lg-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.0;
+  letter-spacing: 0;
+}
+
+.xq-button-md-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.0;
+  letter-spacing: 0;
+}
+
+.xq-button-sm-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.0;
+  letter-spacing: 0;
+}
+
+.xq-chip-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-form-label-lg {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-form-label-md {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-form-label-sm {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-input-text-lg {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-input-text-md {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-input-text-sm {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-nav-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.0;
+  letter-spacing: 0;
+}
+
+.xq-nav-busy-text {
+  font-family: var(--xq-font-body);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.0;
+  letter-spacing: 0;
+}
+
+.xq-nav-horz-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.48;
+  letter-spacing: -0.01em;
+}
+
+.xq-nav-vert-text {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.48;
+  letter-spacing: -0.01em;
+}
+
+.xq-tab-lg-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-tab-md-text {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-tab-sm-text {
+  font-family: var(--xq-font-body);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-menu-row-text {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-menu-description-text {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
+
+.xq-selection-outlined-text {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-selection-label-text {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-selector-label {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+.xq-selector-subtext {
+  font-family: var(--xq-font-body);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.48;
+  letter-spacing: 0;
+}
+
+/* ==========================================================================
+   SEMANTIC COLOR UTILITY CLASSES
+   ========================================================================== */
+
+.xq-bg-primary {
+  background-color: var(--xq-bg-primary);
+}
+.xq-bg-primary-inverse {
+  background-color: var(--xq-bg-primary-inverse);
+}
+.xq-bg-secondary {
+  background-color: var(--xq-bg-secondary);
+}
+.xq-bg-secondary-inverse {
+  background-color: var(--xq-bg-secondary-inverse);
+}
+.xq-bg-tertiary {
+  background-color: var(--xq-bg-tertiary);
+}
+.xq-bg-tertiary-inverse {
+  background-color: var(--xq-bg-tertiary-inverse);
+}
+.xq-bg-quaternary {
+  background-color: var(--xq-bg-quaternary);
+}
+.xq-bg-quaternary-inverse {
+  background-color: var(--xq-bg-quaternary-inverse);
+}
+.xq-bg-brand {
+  background-color: var(--xq-bg-brand);
+}
+.xq-bg-success {
+  background-color: var(--xq-bg-success);
+}
+.xq-bg-success-inverse {
+  background-color: var(--xq-bg-success-inverse);
+}
+.xq-bg-error {
+  background-color: var(--xq-bg-error);
+}
+.xq-bg-error-inverse {
+  background-color: var(--xq-bg-error-inverse);
+}
+.xq-bg-warning {
+  background-color: var(--xq-bg-warning);
+}
+.xq-bg-warning-inverse {
+  background-color: var(--xq-bg-warning-inverse);
+}
+.xq-bg-skrimm-image {
+  background-color: var(--xq-bg-skrimm-image);
+}
+.xq-bg-skrimm-overlay {
+  background-color: var(--xq-bg-skrimm-overlay);
+}
+.xq-bg-skrimm-overlay-2 {
+  background-color: var(--xq-bg-skrimm-overlay-2);
+}
+.xq-bg-blur {
+  background-color: var(--xq-bg-blur);
+}
+.xq-bg-blur-inverse {
+  background-color: var(--xq-bg-blur-inverse);
+}
+
+.xq-text-primary {
+  color: var(--xq-content-primary);
+}
+.xq-text-primary-inverse {
+  color: var(--xq-content-primary-inverse);
+}
+.xq-text-secondary {
+  color: var(--xq-content-secondary);
+}
+.xq-text-secondary-inverse {
+  color: var(--xq-content-secondary-inverse);
+}
+.xq-text-brand {
+  color: var(--xq-content-brand-primary);
+}
+.xq-text-tertiary {
+  color: var(--xq-content-tertiary);
+}
+.xq-text-tertiary-inverse {
+  color: var(--xq-content-tertiary-inverse);
+}
+.xq-text-notification {
+  color: var(--xq-content-notification);
+}
+.xq-text-error {
+  color: var(--xq-content-error);
+}
+.xq-text-error-inverse {
+  color: var(--xq-content-error-inverse);
+}
+.xq-text-success {
+  color: var(--xq-content-success);
+}
+.xq-text-success-inverse {
+  color: var(--xq-content-success-inverse);
+}
+.xq-text-disabled {
+  color: var(--xq-content-disabled);
+}
+.xq-text-disabled-inverse {
+  color: var(--xq-content-disabled-inverse);
+}
+
+.xq-border-alpha {
+  border-color: var(--xq-line-alpha);
+}
+.xq-border-alpha-inverse {
+  border-color: var(--xq-line-alpha-inverse);
+}
+.xq-border-primary {
+  border-color: var(--xq-line-primary);
+}
+.xq-border-primary-inverse {
+  border-color: var(--xq-line-primary-inverse);
+}
+.xq-border-brand {
+  border-color: var(--xq-line-brand);
+}
+.xq-border-brand-inverse {
+  border-color: var(--xq-line-brand-inverse);
+}
+.xq-border-emphasis {
+  border-color: var(--xq-line-emphasis);
+}
+.xq-border-emphasis-inverse {
+  border-color: var(--xq-line-emphasis-inverse);
+}
+.xq-border-input {
+  border-color: var(--xq-line-input);
+}
+.xq-border-input-inverse {
+  border-color: var(--xq-line-input-inverse);
+}
+.xq-border-error {
+  border-color: var(--xq-line-error);
+}
+.xq-border-error-inverse {
+  border-color: var(--xq-line-error-inverse);
+}
+.xq-border-disabled {
+  border-color: var(--xq-line-disabled);
+}
+.xq-border-disabled-inverse {
+  border-color: var(--xq-line-disabled-inverse);
+}
+
+/* ==========================================================================
+   COMPONENT UTILITY CLASSES
+   ========================================================================== */
+
+.xq-rounded-button {
+  border-radius: var(--xq-radius-button);
+}
+.xq-rounded-card {
+  border-radius: var(--xq-radius-card);
+}
+.xq-rounded-checkbox {
+  border-radius: var(--xq-radius-checkbox);
+}
+.xq-rounded-badge {
+  border-radius: var(--xq-radius-badge);
+}
+.xq-rounded-image {
+  border-radius: var(--xq-radius-image);
+}
+.xq-rounded-input {
+  border-radius: var(--xq-radius-input);
+}
+.xq-rounded-overlay {
+  border-radius: var(--xq-radius-overlay);
+}
+.xq-rounded-row {
+  border-radius: var(--xq-radius-row);
+}
+.xq-rounded-search {
+  border-radius: var(--xq-radius-search);
+}
+.xq-rounded-segment {
+  border-radius: var(--xq-radius-segment);
+}
+.xq-rounded-sidenav {
+  border-radius: var(--xq-radius-sidenav);
+}
+.xq-rounded-switch {
+  border-radius: var(--xq-radius-switch);
+}
+
+.xq-stroke-base {
+  border-width: var(--xq-stroke-base);
+}
+.xq-stroke-light {
+  border-width: var(--xq-stroke-light);
+}
+.xq-stroke-emphasis {
+  border-width: var(--xq-stroke-emphasis);
+}
+
+.xq-h-button-lg {
+  height: var(--xq-density-button-lg);
+}
+.xq-h-button-md {
+  height: var(--xq-density-button-md);
+}
+.xq-h-button-sm {
+  height: var(--xq-density-button-sm);
+}
+.xq-h-input-lg {
+  height: var(--xq-density-input-lg);
+}
+.xq-h-input-md {
+  height: var(--xq-density-input-md);
+}
+.xq-h-input-sm {
+  height: var(--xq-density-input-sm);
+}
+.xq-h-search-lg {
+  height: var(--xq-density-search-lg);
+}
+.xq-h-search-md {
+  height: var(--xq-density-search-md);
+}
+.xq-h-search-sm {
+  height: var(--xq-density-search-sm);
+}
+.xq-h-tab-pill-lg {
+  height: var(--xq-density-tab-pill-lg);
+}
+.xq-h-tab-pill-md {
+  height: var(--xq-density-tab-pill-md);
+}
+.xq-h-tab-pill-sm {
+  height: var(--xq-density-tab-pill-sm);
+}
+.xq-h-tab-underline-md {
+  height: var(--xq-density-tab-underline-md);
+}
+.xq-h-tab-underline-sm {
+  height: var(--xq-density-tab-underline-sm);
+}
+
+.xq-h-row-md {
+  height: var(--xq-density-row-md);
+}
+
+.xq-shadow-light {
+  box-shadow: 0 2px 8px var(--xq-shadow-light);
+}
+.xq-shadow-medium {
+  box-shadow: 0 4px 12px var(--xq-shadow-medium);
+}
+.xq-shadow-heavy {
+  box-shadow: 0 4px 24px var(--xq-shadow-heavy);
+}
+
+/* ==========================================================================
+   MARKETING LAYOUT UTILITIES
+   ========================================================================== */
+
+@media (min-width: 1024px) {
+  .xq-marketing-section {
+    padding-left: var(--xq-marketing-desktop-h);
+    padding-right: var(--xq-marketing-desktop-h);
+    padding-top: var(--xq-marketing-desktop-v);
+    padding-bottom: var(--xq-marketing-desktop-v);
+  }
+
+  .xq-marketing-h {
+    padding-left: var(--xq-marketing-desktop-h);
+    padding-right: var(--xq-marketing-desktop-h);
+  }
+
+  .xq-marketing-v {
+    padding-top: var(--xq-marketing-desktop-v);
+    padding-bottom: var(--xq-marketing-desktop-v);
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .xq-marketing-section {
+    padding-left: var(--xq-marketing-tablet-h);
+    padding-right: var(--xq-marketing-tablet-h);
+    padding-top: var(--xq-marketing-tablet-v);
+    padding-bottom: var(--xq-marketing-tablet-v);
+  }
+
+  .xq-marketing-h {
+    padding-left: var(--xq-marketing-tablet-h);
+    padding-right: var(--xq-marketing-tablet-h);
+  }
+
+  .xq-marketing-v {
+    padding-top: var(--xq-marketing-tablet-v);
+    padding-bottom: var(--xq-marketing-tablet-v);
+  }
+}
+
+@media (max-width: 767px) {
+  .xq-marketing-section {
+    padding-left: var(--xq-marketing-mobile-h);
+    padding-right: var(--xq-marketing-mobile-h);
+    padding-top: var(--xq-marketing-mobile-v);
+    padding-bottom: var(--xq-marketing-mobile-v);
+  }
+
+  .xq-marketing-h {
+    padding-left: var(--xq-marketing-mobile-h);
+    padding-right: var(--xq-marketing-mobile-h);
+  }
+
+  .xq-marketing-v {
+    padding-top: var(--xq-marketing-mobile-v);
+    padding-bottom: var(--xq-marketing-mobile-v);
+  }
+}
+
+/* ==========================================================================
+   INTERACTIVE STATE UTILITIES
+   ========================================================================== */
+
+.xq-state-hover:hover {
+  background-color: var(--xq-state-hover);
+}
+
+.xq-state-hover-inverse:hover {
+  background-color: var(--xq-state-hover-inverse);
+}
+
+.xq-state-press:active {
+  background-color: var(--xq-state-press);
+}
+
+.xq-state-press-inverse:active {
+  background-color: var(--xq-state-press-inverse);
+}
+
+.xq-state-active {
+  background-color: var(--xq-state-active);
+}
+
+.xq-state-active-inverse {
+  background-color: var(--xq-state-active-inverse);
+}
+
+.xq-state-active-brand {
+  background-color: var(--xq-state-active-brand);
+}
+
+.xq-state-disabled {
+  background-color: var(--xq-state-disabled);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.xq-state-disabled-inverse {
+  background-color: var(--xq-state-disabled-inverse);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ==========================================================================
+   FOCUS STATES (ACCESSIBILITY)
+   ========================================================================== */
+
+.xq-state-focus:focus,
+.xq-state-focus:focus-visible {
+  outline: 2px solid var(--xq-color-brand);
+  outline-offset: 2px;
+}
+
+.xq-state-focus-inverse:focus,
+.xq-state-focus-inverse:focus-visible {
+  outline: 2px solid var(--xq-color-white-a100);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   TRANSITION TOKENS
+   ========================================================================== */
+
+.xq-transition-fast {
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+.xq-transition-base {
+  transition-duration: 250ms;
+  transition-timing-function: ease-out;
+}
+
+.xq-transition-slow {
+  transition-duration: 400ms;
+  transition-timing-function: ease-out;
+}
+
+/* ==========================================================================
+   RESPONSIVE TYPOGRAPHY
+   Large display sizes scaled down for mobile
+   ========================================================================== */
+
+@media (max-width: 767px) {
+  .xq-display-280 {
+    font-size: 64px;
+  }
+
+  .xq-display-160 {
+    font-size: 56px;
+  }
+
+  .xq-display-80 {
+    font-size: 40px;
+  }
+
+  .xq-display-56 {
+    font-size: 32px;
+  }
+
+  .xq-headline-48 {
+    font-size: 32px;
+  }
+
+  .xq-headline-40 {
+    font-size: 28px;
+  }
+}
