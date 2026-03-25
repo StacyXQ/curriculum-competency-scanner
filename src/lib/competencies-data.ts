@@ -91,3 +91,10 @@ export function getCompetenciesByDomain(domain: string): Competency[] {
 export function getCompetencyById(id: string): Competency | undefined {
   return XQ_COMPETENCIES.find((c) => c.id === id);
 }
+
+/** Find a competency by name (case-insensitive) or ID. */
+export function findCompetency(nameOrId: string): Competency | undefined {
+  return XQ_COMPETENCIES.find(
+    (c) => c.id === nameOrId || c.name.toLowerCase() === nameOrId.toLowerCase()
+  );
+}
